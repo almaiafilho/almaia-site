@@ -272,3 +272,12 @@ form small{display:block;color:var(--cinza);margin-top:10px;font-size:.8rem;text
 #quem,#guia{scroll-margin-top:100px}
 @media (max-width:1180px){.menu{gap:16px;font-size:.9rem}.menu .btn{padding:9px 14px}}
 .menu a{white-space:nowrap}
+/* faixa de vídeos no topo do Início */
+.insta-topo{padding:18px 0 22px}
+.insta-cab{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+.insta-cab .kicker{margin:0}
+.insta-cab b{font-size:1.05rem;color:var(--azul,#001b50)}
+.insta-link{margin-left:auto;font-weight:600;text-decoration:none}
+.insta-topo .insta-faixa a{width:150px}
+@media(max-width:820px){.insta-topo .insta-faixa a{width:110px}.insta-cab b{font-size:.95rem}}
+@media(max-width:820px){.insta-topo{padding:12px 0 16px}.insta-cab{gap:8px;margin-bottom:10px}.insta-cab .kicker{display:none}.insta-cab b{font-size:.9rem}.insta-link{font-size:.85rem}}
