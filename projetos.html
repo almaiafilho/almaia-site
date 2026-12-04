@@ -75,7 +75,25 @@ do painel, e a energia daquele trecho se perde do mesmo jeito.</p></div>
 <p class="lead">Antes de liberar carregadores, o condomínio precisa saber quanto a instalação aguenta. Medimos a demanda real com analisador, calculamos quantos carregadores cabem com segurança e entregamos o projeto e o padrão para todas as vagas.</p>
 <div class="guia-box"><div class="guia-tit">Vai liberar carregador no condomínio?</div>
 <p>Baixe o <b>guia orientativo para síndicos</b>: as etapas certas, o que a IT 45/2026 do Corpo de Bombeiros e a Coelba exigem e como escolher o profissional.</p>
-<a class="btn btn-sec" href="assets/guias/guia-sindico-recarga-ve.pdf" target="_blank" rel="noopener" download>Baixar o guia (PDF)</a></div>
+<button type="button" class="btn btn-sec" onclick="document.getElementById('dlg-guia').showModal()">Baixar o guia (PDF)</button></div>
+<dialog id="dlg-guia" class="dlg-guia"><form id="form-guia" method="dialog">
+<button type="button" class="fechar" aria-label="Fechar" onclick="this.closest('dialog').close()">×</button>
+<div class="guia-tit">Receba o guia do síndico</div>
+<p class="sub">Preencha para liberar o download.</p>
+<label>Nome<input name="entry.1904223976" required autocomplete="name"></label>
+<label>WhatsApp (com DDD)<input name="entry.1521869126" required type="tel" inputmode="tel" placeholder="(71) 9 0000-0000" pattern="[0-9 ()+.-](10,)" autocomplete="tel"></label>
+<label>Nome do condomínio<input name="entry.1558077493" required></label>
+<label>Você é<select name="entry.1358417113" required><option value="">Selecione</option><option>Síndico(a)</option><option>Administradora</option><option>Conselheiro(a)</option><option>Morador(a)</option><option>Outro profissional</option></select></label>
+<label class="lgpd"><input type="checkbox" required> Aceito que a ALMAIA ENGENHARIA use estes dados para enviar o guia e entrar em contato sobre recarga de veículos elétricos. Não compartilhamos seus dados.</label>
+<button type="submit" class="btn btn-pri">Liberar download</button>
+<p class="ok-msg" hidden>Obrigado! O download começou. Se não abrir, <a href="assets/guias/guia-sindico-recarga-ve.pdf" target="_blank" rel="noopener">clique aqui</a>.</p>
+</form></dialog>
+<script>
+document.getElementById('form-guia').addEventListener('submit',function(e){e.preventDefault();var f=this,b=f.querySelector('button[type=submit]');b.disabled=true;b.textContent='Enviando...';
+fetch('https://docs.google.com/forms/d/e/1FAIpQLScLGra9WlU8XWy4O0w6HzC-F_BFDHwphKCyV6KArmLY_y11cw/formResponse',{method:'POST',mode:'no-cors',body:new FormData(f)}).catch(function(){}).finally(function(){
+var a=document.createElement('a');a.href='assets/guias/guia-sindico-recarga-ve.pdf';a.download='Guia do Sindico - Recarga VE - ALMAIA.pdf';document.body.appendChild(a);a.click();a.remove();
+b.style.display='none';f.querySelector('.ok-msg').hidden=false;});});
+</script>
 <div style="margin-top:22px"><a class="btn btn-pri" href="https://wa.me/5571984426518?text=Ol%C3%A1%21%20Quero%20saber%20sobre%20carregadores%20de%20ve%C3%ADculo%20el%C3%A9trico%20no%20meu%20condom%C3%ADnio." target="_blank" rel="noopener">Falar sobre o meu condomínio</a></div></div>
 </div></section><section class="escura contato" id="contato"><div class="wrap grade2">
 <div><div class="kicker">Contato</div><h2>Vamos conversar sobre o seu projeto?</h2>
