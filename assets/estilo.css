@@ -184,3 +184,49 @@ form small{display:block;color:var(--cinza);margin-top:10px;font-size:.8rem;text
 .faq summary::after{content:'+';float:right;color:var(--lavanda);font-size:1.3em;line-height:1}
 .faq details[open] summary::after{content:'–'}
 .faq p{margin:12px 0 0;color:#445}
+
+/* ---- Termografia com drone ---- */
+.termo .termo-topo{align-items:center;margin-bottom:44px}
+.termo figure{margin:0}
+.termo figure img,.termo figure video{display:block;width:100%;border-radius:10px}
+.termo figcaption{font-size:.82rem;color:var(--cinza);margin-top:6px}
+.termo .foto-usina video{aspect-ratio:5/4;object-fit:cover;background:#1a0b2e}
+.termo .casos{display:grid;grid-template-columns:repeat(2,1fr);gap:34px}
+.termo .caso{background:#fff;border-radius:14px;box-shadow:0 6px 24px rgba(10,30,80,.08);padding:16px}
+.termo .caso h3{margin:14px 4px 6px}
+.termo .caso p{margin:0 4px 6px;color:var(--cinza)}
+.termo .par{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.termo .par img{aspect-ratio:5/4;object-fit:cover}
+.termo .termo-perto{margin-top:54px;align-items:center}
+.termo .termo-perto .par img{aspect-ratio:3/4}
+@media(max-width:820px){.termo .casos{grid-template-columns:1fr}}
+
+/* ---- Galeria de obras ---- */
+.obras .galeria{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}
+.obras .galeria figure{margin:0;overflow:hidden;border-radius:10px}
+.obras .galeria img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+.obras .galeria figure:hover img{transform:scale(1.05)}
+.obras .galeria figure:first-child{grid-column:span 2;grid-row:span 2}
+.obras .galeria figure:first-child img{height:100%}
+@media(max-width:820px){.obras .galeria{grid-template-columns:1fr 1fr}}
+
+/* ---- Trechos de projetos ---- */
+.pranchas .galeria-prj{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}
+.pranchas figure{margin:0;background:#fff;border:1px solid #e3e7ef;border-radius:12px;overflow:hidden}
+.pranchas figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top left;}
+.pranchas figcaption{padding:12px 14px;font-size:.9rem;color:var(--cinza)}
+.pranchas figcaption b{display:block;color:var(--azul);font-size:1rem}
+@media(max-width:820px){.pranchas .galeria-prj{grid-template-columns:1fr 1fr}}
+
+/* ---- Subestações ---- */
+.sub figure{margin:0}.sub figure img{display:block;width:100%;border-radius:10px;border:1px solid #e3e7ef}
+.sub figcaption{font-size:.82rem;color:var(--cinza);margin-top:6px}
+.sub .par{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sub .par img{aspect-ratio:3/4;object-fit:cover;object-position:top}
+.sub .fotos-sub{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+.sub .fotos-sub img{aspect-ratio:3/4;object-fit:cover}
+@media(max-width:820px){.sub .fotos-sub{grid-template-columns:1fr 1fr}}
+.obras .galeria figure{position:relative}
+.obras .galeria figcaption{position:absolute;left:10px;bottom:10px;background:rgba(10,25,60,.82);color:#fff;font-size:.8rem;font-weight:600;padding:5px 10px;border-radius:6px}
+.obras .galeria .total{grid-column:span 2;background:#0a193c;color:#fff;border-radius:10px;display:flex;flex-direction:column;justify-content:center;padding:20px 26px}
+.obras .galeria .total strong{font-size:2rem;line-height:1.1}
+.obras .galeria .total span{opacity:.85;margin-top:4px}
