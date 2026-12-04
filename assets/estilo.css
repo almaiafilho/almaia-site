@@ -230,3 +230,6 @@ form small{display:block;color:var(--cinza);margin-top:10px;font-size:.8rem;text
 .obras .galeria .total{grid-column:span 2;background:#0a193c;color:#fff;border-radius:10px;display:flex;flex-direction:column;justify-content:center;padding:20px 26px}
 .obras .galeria .total strong{font-size:2rem;line-height:1.1}
 .obras .galeria .total span{opacity:.85;margin-top:4px}
+.guia-box{margin-top:24px;background:#fff;border-left:4px solid var(--lavanda);border-radius:var(--raio);padding:18px 22px}
+.guia-box .guia-tit{font-family:var(--titulo);font-weight:700;color:var(--azul);font-size:1.2rem;margin-bottom:4px}
+.guia-box p{color:var(--cinza);font-size:.95rem;margin-bottom:12px}
